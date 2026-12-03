@@ -1,0 +1,177 @@
+{
+  "username": "https://github.com/vivek-jangela",
+  "name": [
+    "VIVEK",
+    "JANGELA."
+  ],
+  "role": "AI ENGINEER / FULL-STACK",
+  "tagline": [
+    "I build AI agents and full-stack products,",
+    "and ship them fast enough to win hackathons."
+  ],
+  "linkedin": "https://www.linkedin.com/in/vivek-jangela-382113318",
+  "portfolio": "https://vivek-jangela.github.io/vivek-portfolio/#/",
+  "heroStats": [
+
+    {
+      "value": "4",
+      "label": "MAJOR PROJECT"
+    },
+    {
+      "value": "1",
+      "label": "HACKATHON WINS"
+    },
+    {
+      "value": "100+",
+      "label": "LEETCODE"
+    },
+    {
+      "value": "10+",
+      "label": "REPOS"
+    }
+  ],
+  "projects": [
+    {
+      "title": "SUDARSHAN",
+      "stack": "REACT.JS / PYTHON / AI",
+      "desc": [
+        "An AI-powered cyber fraud detection platform that identifies online scams,",
+        "assesses risks, and supports cybercrime investigation."
+      ],
+      "url": "https://github.com/vivek-jangela/sudarshan-scamshield",
+      "theme": "dark",
+      "headline": [
+        "Detect threats early",
+        "Make the digital world safer."
+      ],
+      "screenshot": "sudarshan.jpeg"
+    },
+    {
+      "title": "HireSure",
+      "stack": "FULL STACK / AI",
+      "desc": [
+        "A recruitment verification platform that detects fake and duplicate offer",
+        "letters and enables secure sharing of verified employment information."
+      ],
+      "url": "https://github.com/vivek-jangela/HireSure",
+      "theme": "light",
+      "headline": [
+        "Verify every offer",
+        "Build trust in recruitment."
+      ],
+      "screenshot": "hire sure.jpeg"
+    },
+    {
+      "title": "RoadSOS",
+      "stack": "WEB DEVELOPMENT / FULL STACK",
+      "desc": [
+        "A road emergency assistance platform that connects users with nearby",
+        "support services for vehicle breakdowns and roadside emergencies."
+      ],
+      "url": "https://github.com/ashu-mishra06/RoadSOS",
+      "theme": "dark",
+      "headline": [
+        "Stranded? We've got your back",
+        "Reliable roadside assistance, anytime."
+      ],
+      "screenshot": "Home-screen.jpeg"
+    },
+    {
+      "title": "LIVE CURRENCY CONVERTER",
+      "stack": "WEB / API INTEGRATION",
+      "desc": [
+        "A responsive web application that converts multiple",
+        "currencies using live exchange rates through API integration."
+      ],
+      "url": "https://github.com/vivek-jangela/currencyconvertor",
+      "theme": "light",
+      "headline": [
+        "Currencies without boundaries",
+        "Convert smarter with live rates."
+      ],
+      "screenshot": "currencyconverter.jpeg"
+    }
+  ],
+  "track": {
+    "label": "BY THE NUMBERS",
+    "items": [
+      {
+        "value": "5+",
+        "label": "HACKATHON PARTICIPATING",
+        "note": ""
+      },
+      {
+        "value": "100+",
+        "label": "LEETCODE SOLVED",
+        "note": ""
+      },
+      {
+        "value": "5+",
+        "label": "PROJECTS BUILT",
+        "note": "Real-world Projects"
+      }
+    ]
+  },
+  "stack": [
+    {
+      "label": "LANGUAGES",
+      "items": [
+        "Java",
+        "Python",
+        "React.js",
+        "MySQL"
+        
+      ]
+    },
+    {
+      "label": "AI / ML & INTEGRATION",
+      "items": [
+        "Model Integration",
+        "Machine Learning",
+        "NumPy",
+        "Pandas",
+        "scikit-learn"
+      ]
+    },
+    {
+      "label": "FULL-STACK",
+      "items": [
+        "React.js",
+        "Responsive Web Design",
+        "Node.js",
+        "FastAPI",
+        "MySQL"
+      ]
+    },
+    {
+      "label": "TOOLS",
+      "items": [
+        "GitHub Actions",
+        "Linux",
+        "Git"
+      ]
+    }
+  ],
+  "cta": {
+    "title": [
+      "Curious minds build better things.",
+      "Let's turn ideas into reality."
+    ],
+    "sub": "\u2192 DM ME ON LINKEDIN"
+  },
+  "colors": {
+    "accent": "#C6FF3D",
+    "bg": "#0D1117",
+    "panel": "#151B23",
+    "line": "#2A3342",
+    "text": "#E6EDF3",
+    "muted": "#8B949E"
+  },
+  "terminal": [
+    "role      : AI engineer",
+    "focus     : agents, full-stack, LLM apps",
+    "location  : your city, India",
+    "status    : open to internships",
+    "stack     : python \u00b7 typescript \u00b7 next.js"
+  ]
+}

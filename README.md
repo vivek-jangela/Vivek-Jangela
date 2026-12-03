@@ -1,0 +1,32 @@
+<div align="center">
+
+<img src="assets/hero.svg" alt="Hero" width="100%"/>
+
+<a href="https://www.linkedin.com/in/your-handle"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"/></a>
+<a href="https://your-site.dev"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"/></a>
+
+<img src="assets/h-work.svg" alt="Selected work" width="100%"/>
+
+<table>
+  <tr>
+    <td><a href="https://github.com/your-github-username/project-one"><img src="assets/project-1.svg" alt="Project 1"/></a></td>
+    <td><a href="https://github.com/your-github-username/project-two"><img src="assets/project-2.svg" alt="Project 2"/></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/your-github-username/project-three"><img src="assets/project-3.svg" alt="Project 3"/></a></td>
+    <td><a href="https://github.com/your-github-username/project-four"><img src="assets/project-4.svg" alt="Project 4"/></a></td>
+  </tr>
+</table>
+
+<img src="assets/h-track.svg" alt="Track record" width="100%"/>
+<img src="assets/track.svg" alt="By the numbers" width="100%"/>
+
+<img src="assets/h-stack.svg" alt="Stack" width="100%"/>
+<img src="assets/stack.svg" alt="What I build with" width="100%"/>
+
+<img src="assets/h-activity.svg" alt="Activity" width="100%"/>
+<img src="assets/activity.svg" alt="GitHub activity" width="100%"/>
+
+<a href="https://www.linkedin.com/in/your-handle"><img src="assets/cta.svg" alt="Let's talk" width="100%"/></a>
+
+</div>

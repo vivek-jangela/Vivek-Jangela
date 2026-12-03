@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="230" viewBox="0 0 410 230">
+  <defs><clipPath id="c"><rect width="410" height="230" rx="14"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="410" height="230" fill="#151B23"/>
+    
+    <text x="388" y="74" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="900" font-size="64" fill="none" stroke="#2A3342" stroke-width="1.5">02</text>
+    <text x="24" y="40" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.6" fill="#C6FF3D">PROJECT_02</text>
+    <text x="24" y="90" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="28" letter-spacing="-0.6" fill="#E6EDF3">Project Two</text>
+    <text x="24" y="122" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="14" fill="#8B949E">One-line what it does.</text>
+    <text x="24" y="142" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="14" fill="#8B949E">Second line of impact.</text>
+    <rect x="24" y="176" width="96" height="26" rx="6" fill="none" stroke="#2A3342"/><text x="35" y="193" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#8B949E">TYPESCRIPT</text><rect x="128" y="176" width="36.8" height="26" rx="6" fill="none" stroke="#2A3342"/><text x="139" y="193" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#8B949E">AI</text>
+    <text x="386" y="194" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#C6FF3D">view repo →</text>
+  </g>
+  <rect x="0.5" y="0.5" width="409" height="229" rx="14" fill="none" stroke="#2A3342"/>
+</svg>

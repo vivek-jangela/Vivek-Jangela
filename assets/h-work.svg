@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64">
+  <style>.t{fill:#0D1117}.m{fill:#5A6B00}@media (prefers-color-scheme:dark){.t{fill:#E6EDF3}.m{fill:#C6FF3D}}</style>
+  <text class="m" x="2" y="44" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700">//</text>
+  <text class="t" x="34" y="44" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="30" letter-spacing="-0.8">Built &amp; shipped</text>
+  <text class="m" x="838" y="44" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.6">[01] SELECTED WORK</text>
+</svg>
