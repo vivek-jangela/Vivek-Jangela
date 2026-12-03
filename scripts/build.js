@@ -5,6 +5,17 @@ const path = require("path");
 const { cfg, C, esc, SANS, MONO, write, label, root } = require("./lib");
 
 const W = 840;
+const wrap = (text, max, maxLines) => {
+  const words = String(text).split(/\s+/), lines = [];
+  let cur = "";
+  words.forEach((w) => {
+    if ((cur + " " + w).trim().length > max) { lines.push(cur); cur = w; } else cur = (cur + " " + w).trim();
+  });
+  if (cur) lines.push(cur);
+  if (lines.length > maxLines) { lines.length = maxLines; lines[maxLines - 1] = lines[maxLines - 1].replace(/.{0,2}$/, "") + "…"; }
+  return lines;
+};
+const clip = (t, n) => (t.length > n ? t.slice(0, n - 1) + "…" : t);
 const panel = (w, h, extra = "") => `<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="14" fill="${C.panel}" stroke="${C.line}" ${extra}/>`;
 
 // ---------- HERO ----------
@@ -15,7 +26,7 @@ function hero() {
   const term = cfg.terminal
     .map((l, i) => {
       const [k, ...v] = l.split(":");
-      return `<text x="500" y="${150 + i * 26}" font-family="${MONO}" font-size="13"><tspan fill="${C.muted}" xml:space="preserve">${esc(k.trim().padEnd(9))}: </tspan><tspan fill="${C.text}">${esc(v.join(":").trim())}</tspan></text>`;
+      return `<text x="500" y="${150 + i * 26}" font-family="${MONO}" font-size="13"><tspan fill="${C.muted}" xml:space="preserve">${esc(k.trim().padEnd(9))}: </tspan><tspan fill="${C.text}">${esc(clip(v.join(":").trim(), 34))}</tspan></text>`;
     })
     .join("");
   const stats = cfg.heroStats
@@ -39,14 +50,14 @@ function hero() {
   <text x="40" y="282" font-family="${SANS}" font-size="16" fill="${C.muted}">${esc(cfg.tagline[0])}</text>
   <text x="40" y="304" font-family="${SANS}" font-size="16" fill="${C.muted}">${esc(cfg.tagline[1])}</text>
   <!-- terminal window -->
-  <rect x="470" y="40" width="330" height="236" rx="10" fill="${C.panel}" stroke="${C.line}"/>
-  <rect x="470" y="40" width="330" height="32" rx="10" fill="#1C2430"/>
-  <rect x="470" y="60" width="330" height="12" fill="#1C2430"/>
-  <circle cx="490" cy="56" r="5" fill="#FF5F57"/><circle cx="508" cy="56" r="5" fill="#FEBC2E"/><circle cx="526" cy="56" r="5" fill="#28C840"/>
-  ${label(560, 60, "profile.sh", C.muted, 11)}
-  <text x="486" y="108" font-family="${MONO}" font-size="13" fill="${C.accent}">❯ cat about.txt</text>
-  ${term.replace(/x="500"/g, 'x="486"')}
-  <rect x="606" y="96" width="8" height="14" fill="${C.accent}"/>
+  <rect x="450" y="40" width="350" height="236" rx="10" fill="${C.panel}" stroke="${C.line}"/>
+  <rect x="450" y="40" width="350" height="32" rx="10" fill="#1C2430"/>
+  <rect x="450" y="60" width="350" height="12" fill="#1C2430"/>
+  <circle cx="470" cy="56" r="5" fill="#FF5F57"/><circle cx="488" cy="56" r="5" fill="#FEBC2E"/><circle cx="506" cy="56" r="5" fill="#28C840"/>
+  ${label(540, 60, "profile.sh", C.muted, 11)}
+  <text x="466" y="108" font-family="${MONO}" font-size="13" fill="${C.accent}">❯ cat about.txt</text>
+  ${term.replace(/x="500"/g, 'x="466"')}
+  <rect x="586" y="96" width="8" height="14" fill="${C.accent}"/>
   <line x1="40" y1="322" x2="${W - 40}" y2="322" stroke="${C.line}"/>
   ${stats}
 </svg>`;
@@ -80,7 +91,7 @@ function heading(name, num, kicker, title) {
 // ---------- PROJECT CARDS ----------
 const anyShot = cfg.projects.some((p) => p.screenshot && fs.existsSync(path.join(root, p.screenshot)));
 function projectCard(p, i) {
-  const w = 410, ph = anyShot ? 170 : 0, h = 230 + ph;
+  const w = 410, ph = anyShot ? 170 : 0, h = 240 + ph;
   let preview = "";
   const shot = p.screenshot && fs.existsSync(path.join(root, p.screenshot)) ? path.join(root, p.screenshot) : null;
   if (ph) {
@@ -91,12 +102,14 @@ function projectCard(p, i) {
     preview += `<line x1="0" y1="${ph}" x2="${w}" y2="${ph}" stroke="${C.line}"/>`;
   }
   const y0 = ph;
+  const titleSize = Math.max(18, Math.min(28, Math.floor(300 / (p.title.length * 0.62))));
+  const descLines = wrap(p.desc.join(" "), 50, 3);
   const tags = p.stack.split("/").map((s) => s.trim());
   let tx = 24;
   const chips = tags
     .map((t) => {
       const cw = t.length * 7.4 + 22;
-      const out = `<rect x="${tx}" y="${y0 + 176}" width="${cw}" height="26" rx="6" fill="none" stroke="${C.line}"/>${label(tx + 11, y0 + 193, t, C.muted, 10)}`;
+      const out = `<rect x="${tx}" y="${y0 + 186}" width="${cw}" height="26" rx="6" fill="none" stroke="${C.line}"/>${label(tx + 11, y0 + 203, t, C.muted, 10)}`;
       tx += cw + 8;
       return out;
     })
@@ -108,11 +121,10 @@ function projectCard(p, i) {
     ${preview}
     <text x="${w - 22}" y="${y0 + 74}" text-anchor="end" font-family="${SANS}" font-weight="900" font-size="64" fill="none" stroke="${C.line}" stroke-width="1.5">${String(i + 1).padStart(2, "0")}</text>
     ${label(24, y0 + 40, `PROJECT_${String(i + 1).padStart(2, "0")}`, C.accent, 11)}
-    <text x="24" y="${y0 + 90}" font-family="${SANS}" font-weight="800" font-size="28" letter-spacing="-0.6" fill="${C.text}">${esc(p.title)}</text>
-    <text x="24" y="${y0 + 122}" font-family="${SANS}" font-size="14" fill="${C.muted}">${esc(p.desc[0])}</text>
-    <text x="24" y="${y0 + 142}" font-family="${SANS}" font-size="14" fill="${C.muted}">${esc(p.desc[1] || "")}</text>
+    <text x="24" y="${y0 + 90}" font-family="${SANS}" font-weight="800" font-size="${titleSize}" letter-spacing="-0.6" fill="${C.text}">${esc(p.title)}</text>
+    ${descLines.map((l, k) => `<text x="24" y="${y0 + 120 + k * 19}" font-family="${SANS}" font-size="13.5" fill="${C.muted}">${esc(l)}</text>`).join("")}
     ${chips}
-    <text x="${w - 24}" y="${y0 + 194}" text-anchor="end" font-family="${MONO}" font-size="12" fill="${C.accent}">view repo →</text>
+    <text x="${w - 24}" y="${y0 + 204}" text-anchor="end" font-family="${MONO}" font-size="12" fill="${C.accent}">view repo →</text>
   </g>
   <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="14" fill="none" stroke="${C.line}"/>
 </svg>`;

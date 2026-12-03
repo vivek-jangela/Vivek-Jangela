@@ -7,7 +7,7 @@
 
 <img src="assets/h-work.svg" alt="Selected work" width="100%"/>
 
-<table>
+<!-- <table>
   <tr>
     <td><a href="https://github.com/your-github-username/project-one"><img src="assets/project-1.svg" alt="Project 1"/></a></td>
     <td><a href="https://github.com/your-github-username/project-two"><img src="assets/project-2.svg" alt="Project 2"/></a></td>
@@ -16,7 +16,12 @@
     <td><a href="https://github.com/your-github-username/project-three"><img src="assets/project-3.svg" alt="Project 3"/></a></td>
     <td><a href="https://github.com/your-github-username/project-four"><img src="assets/project-4.svg" alt="Project 4"/></a></td>
   </tr>
-</table>
+</table> -->
+
+<a href="https://github.com/vivek-jangela/SUDARSHAN"><img src="assets/project-1.svg" width="49%" alt="Sudarshan"/></a>
+<a href="https://github.com/vivek-jangela/HireSure"><img src="assets/project-2.svg" width="49%" alt="HireSure"/></a>
+<a href="https://github.com/ashu-mishra06/RoadSOS"><img src="assets/project-3.svg" width="49%" alt="RoadSOS"/></a>
+<a href="https://github.com/vivek-jangela/live-currency-converter"><img src="assets/project-4.svg" width="49%" alt="Live Currency Converter"/></a>
 
 <img src="assets/h-track.svg" alt="Track record" width="100%"/>
 <img src="assets/track.svg" alt="By the numbers" width="100%"/>
