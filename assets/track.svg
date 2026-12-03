@@ -1,21 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170"><rect x="0.5" y="0.5" width="159" height="169" rx="12" fill="#151B23" stroke="#2A3342"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170"><rect x="0.5" y="0.5" width="272.3333333333333" height="169" rx="12" fill="#151B23" stroke="#2A3342"/>
       <rect x="16" y="0" width="28" height="3" fill="#C6FF3D"/>
-      <text x="16" y="76" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="36" letter-spacing="-1" fill="#E6EDF3">10+</text>
-      <text x="16" y="102" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.6" fill="#C6FF3D">HACKATHON WINS</text>
-      <text x="16" y="124" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8B949E">national &amp; international</text><rect x="170.5" y="0.5" width="159" height="169" rx="12" fill="#151B23" stroke="#2A3342"/>
-      <rect x="186" y="0" width="28" height="3" fill="#C6FF3D"/>
-      <text x="186" y="76" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="36" letter-spacing="-1" fill="#E6EDF3">700+</text>
-      <text x="186" y="102" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.6" fill="#C6FF3D">LEETCODE SOLVED</text>
-      <text x="186" y="124" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8B949E">Knight badge</text><rect x="340.5" y="0.5" width="159" height="169" rx="12" fill="#151B23" stroke="#2A3342"/>
-      <rect x="356" y="0" width="28" height="3" fill="#C6FF3D"/>
-      <text x="356" y="76" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="36" letter-spacing="-1" fill="#E6EDF3">1850+</text>
-      <text x="356" y="102" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.6" fill="#C6FF3D">CONTEST RATING</text>
-      <text x="356" y="124" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8B949E">top 10% globally</text><rect x="510.5" y="0.5" width="159" height="169" rx="12" fill="#151B23" stroke="#2A3342"/>
-      <rect x="526" y="0" width="28" height="3" fill="#C6FF3D"/>
-      <text x="526" y="76" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="36" letter-spacing="-1" fill="#E6EDF3">200+</text>
-      <text x="526" y="102" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.6" fill="#C6FF3D">CODECHEF SOLVED</text>
-      <text x="526" y="124" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8B949E"></text><rect x="680.5" y="0.5" width="159" height="169" rx="12" fill="#151B23" stroke="#2A3342"/>
-      <rect x="696" y="0" width="28" height="3" fill="#C6FF3D"/>
-      <text x="696" y="76" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="36" letter-spacing="-1" fill="#E6EDF3">150+</text>
-      <text x="696" y="102" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.6" fill="#C6FF3D">SKILLRACK SOLVED</text>
-      <text x="696" y="124" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8B949E"></text></svg>
+      <text x="16" y="76" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="36" letter-spacing="-1" fill="#E6EDF3">5+</text>
+      <text x="16" y="102" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.6" fill="#C6FF3D">HACKATHON PARTICIPATING</text>
+      <text x="16" y="124" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8B949E"></text><rect x="283.8333333333333" y="0.5" width="272.3333333333333" height="169" rx="12" fill="#151B23" stroke="#2A3342"/>
+      <rect x="299.3333333333333" y="0" width="28" height="3" fill="#C6FF3D"/>
+      <text x="299.3333333333333" y="76" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="36" letter-spacing="-1" fill="#E6EDF3">100+</text>
+      <text x="299.3333333333333" y="102" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.6" fill="#C6FF3D">LEETCODE SOLVED</text>
+      <text x="299.3333333333333" y="124" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8B949E"></text><rect x="567.1666666666666" y="0.5" width="272.3333333333333" height="169" rx="12" fill="#151B23" stroke="#2A3342"/>
+      <rect x="582.6666666666666" y="0" width="28" height="3" fill="#C6FF3D"/>
+      <text x="582.6666666666666" y="76" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="36" letter-spacing="-1" fill="#E6EDF3">5+</text>
+      <text x="582.6666666666666" y="102" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.6" fill="#C6FF3D">PROJECTS BUILT</text>
+      <text x="582.6666666666666" y="124" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8B949E">Real-world Projects</text></svg>
