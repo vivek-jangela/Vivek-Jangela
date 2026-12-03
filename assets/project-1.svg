@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="230" viewBox="0 0 410 230">
-  <defs><clipPath id="c"><rect width="410" height="230" rx="14"/></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="240" viewBox="0 0 410 240">
+  <defs><clipPath id="c"><rect width="410" height="240" rx="14"/></clipPath></defs>
   <g clip-path="url(#c)">
-    <rect width="410" height="230" fill="#151B23"/>
+    <rect width="410" height="240" fill="#151B23"/>
     
     <text x="388" y="74" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="900" font-size="64" fill="none" stroke="#2A3342" stroke-width="1.5">01</text>
     <text x="24" y="40" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.6" fill="#C6FF3D">PROJECT_01</text>
     <text x="24" y="90" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-weight="800" font-size="28" letter-spacing="-0.6" fill="#E6EDF3">SUDARSHAN</text>
-    <text x="24" y="122" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="14" fill="#8B949E">An AI-powered cyber fraud detection platform that identifies online scams,</text>
-    <text x="24" y="142" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="14" fill="#8B949E">assesses risks, and supports cybercrime investigation.</text>
-    <rect x="24" y="176" width="81.2" height="26" rx="6" fill="none" stroke="#2A3342"/><text x="35" y="193" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#8B949E">REACT.JS</text><rect x="113.2" y="176" width="66.4" height="26" rx="6" fill="none" stroke="#2A3342"/><text x="124.2" y="193" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#8B949E">PYTHON</text><rect x="187.60000000000002" y="176" width="36.8" height="26" rx="6" fill="none" stroke="#2A3342"/><text x="198.60000000000002" y="193" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#8B949E">AI</text>
-    <text x="386" y="194" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#C6FF3D">view repo →</text>
+    <text x="24" y="120" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="13.5" fill="#8B949E">An AI-powered cyber fraud detection platform that</text><text x="24" y="139" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="13.5" fill="#8B949E">identifies online scams, assesses risks, and</text><text x="24" y="158" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', sans-serif" font-size="13.5" fill="#8B949E">supports cybercrime investigation.</text>
+    <rect x="24" y="186" width="81.2" height="26" rx="6" fill="none" stroke="#2A3342"/><text x="35" y="203" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#8B949E">REACT.JS</text><rect x="113.2" y="186" width="66.4" height="26" rx="6" fill="none" stroke="#2A3342"/><text x="124.2" y="203" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#8B949E">PYTHON</text><rect x="187.60000000000002" y="186" width="36.8" height="26" rx="6" fill="none" stroke="#2A3342"/><text x="198.60000000000002" y="203" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#8B949E">AI</text>
+    <text x="386" y="204" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#C6FF3D">view repo →</text>
   </g>
-  <rect x="0.5" y="0.5" width="409" height="229" rx="14" fill="none" stroke="#2A3342"/>
+  <rect x="0.5" y="0.5" width="409" height="239" rx="14" fill="none" stroke="#2A3342"/>
 </svg>
