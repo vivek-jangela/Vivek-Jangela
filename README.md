@@ -3,7 +3,7 @@
 <img src="assets/hero.svg" alt="Hero" width="100%"/>
 
 <a href="https://www.linkedin.com/in/your-handle"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"/></a>
-<a href="https://your-site.dev"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"/></a>
+<a href="https://vivek-jangela.github.io/vivek-portfolio/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"/></a>
 
 <img src="assets/h-work.svg" alt="Selected work" width="100%"/>
 
@@ -21,7 +21,7 @@
 <a href="https://github.com/vivek-jangela/SUDARSHAN"><img src="assets/project-1.svg" width="49%" alt="Sudarshan"/></a>
 <a href="https://github.com/vivek-jangela/HireSure"><img src="assets/project-2.svg" width="49%" alt="HireSure"/></a>
 <a href="https://github.com/ashu-mishra06/RoadSOS"><img src="assets/project-3.svg" width="49%" alt="RoadSOS"/></a>
-<a href="https://github.com/vivek-jangela/live-currency-converter"><img src="assets/project-4.svg" width="49%" alt="Live Currency Converter"/></a>
+<a href="https://github.com/vivek-jangela/currencyconvertor"><img src="assets/project-4.svg" width="49%" alt="Live Currency Converter"/></a>
 
 <img src="assets/h-track.svg" alt="Track record" width="100%"/>
 <img src="assets/track.svg" alt="By the numbers" width="100%"/>
