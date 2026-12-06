@@ -18,7 +18,7 @@
   </tr>
 </table> -->
 
-<a href="https://github.com/vivek-jangela/SUDARSHAN"><img src="assets/project-1.svg" width="49%" alt="Sudarshan"/></a>
+<a href="https://github.com/vivek-jangela/sudarshan-scamshield"><img src="assets/project-1.svg" width="49%" alt="Sudarshan"/></a>
 <a href="https://github.com/vivek-jangela/HireSure"><img src="assets/project-2.svg" width="49%" alt="HireSure"/></a>
 <a href="https://github.com/ashu-mishra06/RoadSOS"><img src="assets/project-3.svg" width="49%" alt="RoadSOS"/></a>
 <a href="https://github.com/vivek-jangela/currencyconvertor"><img src="assets/project-4.svg" width="49%" alt="Live Currency Converter"/></a>
