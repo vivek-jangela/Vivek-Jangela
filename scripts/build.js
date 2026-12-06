@@ -75,6 +75,18 @@ function button(name, text, primary) {
   );
 }
 
+// ---------- SMALL ACTION BUTTONS (under each project card) ----------
+function actionButton(name, text, primary) {
+  const w = 200, h = 40;
+  write(
+    name,
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
+  <rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="8" fill="${primary ? C.accent : C.panel}" stroke="${primary ? C.accent : C.line}" stroke-width="1.5"/>
+  <text x="${w / 2}" y="25" text-anchor="middle" font-family="${MONO}" font-weight="700" font-size="12" letter-spacing="1.4" fill="${primary ? "#0D1117" : C.text}">${esc(text)}</text>
+</svg>`
+  );
+}
+
 // ---------- SECTION HEADING ----------
 function heading(name, num, kicker, title) {
   write(
@@ -124,7 +136,6 @@ function projectCard(p, i) {
     <text x="24" y="${y0 + 90}" font-family="${SANS}" font-weight="800" font-size="${titleSize}" letter-spacing="-0.6" fill="${C.text}">${esc(p.title)}</text>
     ${descLines.map((l, k) => `<text x="24" y="${y0 + 120 + k * 19}" font-family="${SANS}" font-size="13.5" fill="${C.muted}">${esc(l)}</text>`).join("")}
     ${chips}
-    <text x="${w - 24}" y="${y0 + 204}" text-anchor="end" font-family="${MONO}" font-size="12" fill="${C.accent}">view repo →</text>
   </g>
   <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="14" fill="none" stroke="${C.line}"/>
 </svg>`;
@@ -190,6 +201,8 @@ function cta() {
 write("hero.svg", hero());
 button("btn-linkedin.svg", "LINKEDIN", false);
 button("btn-portfolio.svg", "PORTFOLIO", true);
+actionButton("btn-repo.svg", "</> SOURCE CODE", false);
+actionButton("btn-demo.svg", "● LIVE DEMO ↗", true);
 heading("h-work.svg", "01", "SELECTED WORK", "Built & shipped");
 heading("h-track.svg", "02", "TRACK RECORD", "Proof of work");
 heading("h-stack.svg", "03", "STACK", "Tools I reach for");
